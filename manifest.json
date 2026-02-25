@@ -1,0 +1,325 @@
+{
+  "source_base_path": "C:/Users/irinfor1.ALTAMIRA/source/repos/KalkulagailuaIruzkindu",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "Doku/api/Kalkulagailua.EragiketaAukera.yml",
+      "output": {
+        ".html": {
+          "relative_path": "Doku/api/Kalkulagailua.EragiketaAukera.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kalkulagailua.EragiketaAukera",
+      "Summary": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "Doku/api/Kalkulagailua.Kalkulagailu.yml",
+      "output": {
+        ".html": {
+          "relative_path": "Doku/api/Kalkulagailua.Kalkulagailu.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kalkulagailua.Kalkulagailu",
+      "Summary": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "Doku/api/Kalkulagailua.yml",
+      "output": {
+        ".html": {
+          "relative_path": "Doku/api/Kalkulagailua.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kalkulagailua",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "Doku/api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "Doku/api/toc.html"
+        },
+        ".json": {
+          "relative_path": "Doku/api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "Doku/docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "Doku/docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "Doku/docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "Doku/docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "Doku/docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "Doku/docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "Doku/docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "Doku/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "Doku/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "Doku/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "Doku/toc.html"
+        },
+        ".json": {
+          "relative_path": "Doku/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Kalkulagailua.EragiketaAukera.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Kalkulagailua.EragiketaAukera.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kalkulagailua.EragiketaAukera",
+      "Summary": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Kalkulagailua.Kalkulagailu.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Kalkulagailua.Kalkulagailu.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kalkulagailua.Kalkulagailu",
+      "Summary": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Kalkulagailua.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Kalkulagailua.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kalkulagailua",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/KontrolPuntua.Program.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/KontrolPuntua.Program.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "KontrolPuntua.Program",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/KontrolPuntua.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/KontrolPuntua.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "KontrolPuntua",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WebGarapneaProba.Controllers.HomeController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WebGarapneaProba.Controllers.HomeController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WebGarapneaProba.Controllers.HomeController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WebGarapneaProba.Controllers.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WebGarapneaProba.Controllers.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WebGarapneaProba.Controllers",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WebGarapneaProba.Models.ErrorViewModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WebGarapneaProba.Models.ErrorViewModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WebGarapneaProba.Models.ErrorViewModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WebGarapneaProba.Models.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WebGarapneaProba.Models.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WebGarapneaProba.Models",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
